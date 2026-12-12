@@ -5,3 +5,7 @@ dist/
 npm-debug.log*
 
 prototype
+# Local agent context and exported archives
+AGENTS.md
+sugarbuzz-web-section.patch
+public/assets/*.zip
